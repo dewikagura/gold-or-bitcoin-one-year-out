@@ -18,7 +18,7 @@ import os
 ENTRY = (
     "Gold, a year out: central banks bought 321t Q3, 28% off peak "
     "\u2014 a price-blind bid. Risk: real yields 2.86%; "
-    "one more hike breaks the floor."
+    "one more hike breaks the bid."
 )
 
 
